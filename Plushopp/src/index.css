@@ -1,5 +1,6 @@
 :root {
   --hatter: #f8e5d6; /* Belső oldal/kártya krémszínű háttere */
+  --hatter-vilagos: #fff3e9; /* Belső kiemelő háttér */
 
   --hatter-pink: #fdcfd2; /* Rózsaszín termékkép háttér */
   --hatter-kek: #c3d8e9; /* Kék termékkép háttér */
@@ -89,4 +90,10 @@ img {
 }
 .kep-barna {
   background-color: var(--hatter-vilagosbarna);
+}
+
+table {
+  background-color: var(--hatter-vilagos);
+  padding: 20px;
+  border-radius: 20px;
 }
