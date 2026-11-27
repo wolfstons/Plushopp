@@ -1,9 +1,9 @@
 :root {
-  --hatter: #fcf2e8; /* Belső oldal/kártya krémszínű háttere */
+  --hatter: #f8e5d6; /* Belső oldal/kártya krémszínű háttere */
 
   --hatter-pink: #fdcfd2; /* Rózsaszín termékkép háttér */
   --hatter-kek: #c3d8e9; /* Kék termékkép háttér */
-  --hatter-vilagosbarna: #f8e5d6; /* Meleg törtfehér / világosbézs termékkép háttér */
+  --hatter-vilagosbarna: #c5b4a7; /* Meleg törtfehér / világosbézs termékkép háttér */
 
   --szoveg: #201b15; /* Alap szöveg */
   --szoveg-halvany: #3d3c3b; /* Alcímek, leírások */
@@ -18,7 +18,7 @@
 }
 
 body {
-  background-color: var(--hatter-vilagosbarna);
+  background-color: var(--hatter);
   color: var(--szoveg);
   letter-spacing: 0.08em;
 }
@@ -29,56 +29,59 @@ h2 {
   font-family: "Focim", serif;
 }
 
-h1{
+h1 {
   text-align: center;
 }
 
-nav{
+nav {
   text-align: center;
 }
 
-nav a{
+nav a {
   text-decoration: none;
   padding: 5px;
-} 
-
-article{
-  
-    display: flex;
-    flex-direction: column;
-    padding: 5px;
-    margin: 10px;
-    border-radius: 5pt;
-    border: 2pt rgba(255, 0, 0, 0.438) solid ;
-    
 }
 
-.kep{
+article {
+  display: flex;
+  flex-direction: column;
+  padding: 5px;
+  margin: 10px;
+  border-radius: 5pt;
+  border: 2pt rgba(255, 0, 0, 0.438) solid;
+}
+
+.kep {
   text-align: center;
 }
 
-.gomb{
-    padding: 5px 10px;
-    background-color: var(--szoveg-piros);
-    border: 1pt solid var(--szoveg-piros);
-    border-radius: 50pt;
+.gomb {
+  padding: 5px 10px;
+  background-color: var(--szoveg-piros);
+  border: 1pt solid var(--szoveg-piros);
+  border-radius: 50pt;
 }
 
-.g{
+.g {
   text-align: right;
 }
 
-img{
-    width: 25%;
-    height: auto;
-    background-color: var(--hatter-pink);
-    border-radius: 5pt;
+img {
+  width: 25%;
+  height: auto;
+  border-radius: 5pt;
 }
 
-.nev{
+.nev {
   text-align: center;
 }
 
-
-
-
+.kep-pink {
+  background-color: var(--hatter-pink);
+}
+.kep-kek {
+  background-color: var(--hatter-kek);
+}
+.kep-barna {
+  background-color: var(--hatter-vilagosbarna);
+}
