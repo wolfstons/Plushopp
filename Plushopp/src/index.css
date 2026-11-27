@@ -23,6 +23,11 @@ body {
   letter-spacing: 0.08em;
 }
 
+main {
+  max-width: 800px;
+  margin: auto;
+}
+
 h1,
 h2 {
   color: var(--szoveg-piros);

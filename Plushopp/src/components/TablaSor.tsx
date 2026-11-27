@@ -1,5 +1,8 @@
+import { useState } from "react";
 import type { plussType } from "../types/plussType";
 import { getCardImage, FALLBACK_IMAGE } from "../utils/getCardImage";
+
+const SZINEK = ["kep-pink", "kep-kek", "kep-barna"];
 
 interface TablaSorProps {
   adat: plussType;
@@ -8,11 +11,15 @@ interface TablaSorProps {
 }
 
 export default function TablaSor({ adat, onEdit, onDelete }: TablaSorProps) {
+  const [szin] = useState(
+    () => SZINEK[Math.floor(Math.random() * SZINEK.length)],
+  );
   return (
     <tr>
       <td>{adat.id}</td>
       <td>
         <img
+          className={szin}
           src={getCardImage(adat)}
           alt={adat.nev}
           width={50}
