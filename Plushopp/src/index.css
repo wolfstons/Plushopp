@@ -97,3 +97,156 @@ table {
   padding: 20px;
   border-radius: 20px;
 }
+/* Kosár és Admin közös alapok */
+.kosar,
+.admin {
+  font-family: system-ui, sans-serif;
+
+  > h2::before {
+    content: "✦ ";
+    font-size: 0.5em;
+    vertical-align: 0.8em;
+  }
+
+  .ar {
+    color: var(--szoveg-piros);
+    font-weight: 700;
+    white-space: nowrap;
+  }
+
+  button {
+    font: inherit;
+    font-size: 0.85rem;
+    padding: 6px 16px;
+    cursor: pointer;
+    border: 1.5px solid var(--szoveg-piros);
+    border-radius: 50pt;
+    background: none;
+    color: var(--szoveg-piros);
+
+    &:hover {
+      background: var(--szoveg-piros);
+      color: #fff;
+    }
+  }
+}
+
+.kosar {
+  > div {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 6px 16px;
+    margin: 0 10px 16px;
+    padding: 14px 18px;
+    background: var(--hatter-vilagos);
+    border-radius: 22px;
+
+    > article {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      align-items: center;
+      gap: 16px;
+      margin: 0;
+      padding: 0;
+      border: 0;
+
+      h2 {
+        text-align: left;
+        margin: 0 0 4px;
+        font-size: 1.4rem;
+      }
+
+      p {
+        margin: 2px 0;
+      }
+    }
+
+    > p {
+      margin: 0;
+    }
+
+    > button {
+      grid-column: 2;
+    }
+  }
+
+  img {
+    width: 90px;
+    aspect-ratio: 1;
+    padding: 8px;
+    object-fit: contain;
+    border-radius: 18px;
+  }
+
+  .gomb {
+    width: 34px;
+    height: 34px;
+    padding: 0;
+    border-radius: 50%;
+    background: var(--szoveg-piros);
+    color: #fff;
+  }
+}
+
+.admin {
+  > table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 6px;
+    padding: 8px 16px;
+  }
+
+  th {
+    text-align: left;
+    padding: 8px 10px;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: var(--szoveg-piros);
+  }
+
+  td {
+    padding: 8px 10px;
+    background: var(--hatter);
+
+    &:first-child {
+      border-radius: 14px 0 0 14px;
+    }
+
+    &:last-child {
+      border-radius: 0 14px 14px 0;
+      white-space: nowrap;
+    }
+
+    img {
+      display: block;
+      width: 50px;
+      height: 50px;
+    }
+
+    button + button {
+      margin-left: 6px;
+      background: var(--szoveg-piros);
+      color: #fff;
+    }
+  }
+
+  tr:hover td {
+    background: var(--hatter-pink);
+  }
+
+  > a {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 10px 22px;
+    border-radius: 50pt;
+    background: var(--szoveg-piros);
+    color: #fff;
+    text-decoration: none;
+
+    &::after {
+      content: " →";
+    }
+  }
+}

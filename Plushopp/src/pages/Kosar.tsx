@@ -14,7 +14,7 @@ function Kosar() {
   }
 
   return (
-    <section>
+    <section className="kosar">
       <h2>Kosár</h2>
       {kosar.map((elem) => (
         <div key={elem.pluss.id}>

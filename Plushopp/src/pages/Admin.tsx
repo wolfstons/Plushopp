@@ -3,7 +3,7 @@ import Tabla from "../components/Tabla";
 
 function Admin() {
   return (
-    <section>
+    <section className="admin">
       <h2>Admin felület</h2>
       <Tabla />
       <Link to="uj-termek">Új termék felvétele</Link>
