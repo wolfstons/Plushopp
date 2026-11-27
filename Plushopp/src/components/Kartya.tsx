@@ -11,7 +11,7 @@ export default function Kartya({ adat }: KartyaProps) {
 
   return (
     <article>
-      <div>
+      <div className="nev">
         <img
           src={getCardImage(adat)}
           alt={adat.nev}
@@ -22,12 +22,12 @@ export default function Kartya({ adat }: KartyaProps) {
         />
       </div>
       <div>
-        <h2>{adat.nev}</h2>
+        <h2 className="nev">{adat.nev}</h2>
         <p>{new Date(adat.szuletesidatum).toLocaleDateString("hu-HU")}</p>
         {adat.ar !== undefined && <p className="ar">{adat.ar} Ft</p>}
       </div>
-      <div>
-        <button onClick={() => kosarba(adat.id)}> + </button>
+      <div className="g">
+        <button  className="gomb" onClick={() => kosarba(adat.id)}> + </button>
       </div>
     </article>
   );
