@@ -1,5 +1,5 @@
 import type { plussType } from "../types/plussType";
-import { getCardImage } from "../utils/getCardImage";
+import { getCardImage, FALLBACK_IMAGE } from "../utils/getCardImage";
 
 interface TablaSorProps {
   adat: plussType;
@@ -19,13 +19,14 @@ export default function TablaSor({ adat, onEdit, onDelete }: TablaSorProps) {
           height={50}
           style={{ objectFit: "cover" }}
           onError={(e) => {
-            e.currentTarget.src = "/images/cards/1.png";
+            const img = e.currentTarget;
+            if (!img.src.endsWith(FALLBACK_IMAGE)) img.src = FALLBACK_IMAGE;
           }}
         />
       </td>
       <td>{adat.nev}</td>
-      <td>{adat.szuletes_nap.toLocaleDateString("hu-HU")}</td>
-      <td className="ar">{adat.ar} Ft</td>
+      <td>{new Date(adat.szuletesidatum).toLocaleDateString("hu-HU")}</td>
+      <td className="ar">{adat.ar !== undefined ? `${adat.ar} Ft` : "-"}</td>
       <td>
         {onEdit && (
           <button type="button" onClick={() => onEdit(adat)}>

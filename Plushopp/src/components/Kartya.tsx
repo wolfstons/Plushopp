@@ -1,40 +1,34 @@
 import { usePlussContext } from "../contexts/PlussContext";
 import type { plussType } from "../types/plussType";
-import { getCardImage } from "../utils/getCardImage";
+import { getCardImage, FALLBACK_IMAGE } from "../utils/getCardImage";
 
 interface KartyaProps {
   adat: plussType;
 }
 
 export default function Kartya({ adat }: KartyaProps) {
+  const { kosarba } = usePlussContext();
 
-    const { kosarba } = usePlussContext()
-
-    return(
-            <article>
-                <div>
-                <img
-                    src={getCardImage(adat)}
-                    alt={adat.nev}
-                    onError={(e) => {
-                    e.currentTarget.src = "/images/cards/1.png";
-                    }}
-                />
-                </div>
-                <div>
-                    <h2>
-                        {adat.nev}
-                    </h2>
-                    <p>
-                        {adat.szuletes_nap.toLocaleDateString('hu-HU')}
-                    </p>
-                    <p className="ar">
-                        {adat.ar}
-                    </p>
-                </div>
-                <div>
-                    <button onClick={()=> kosarba(adat.id)}> + </button>
-                </div>
-            </article>
-    )
+  return (
+    <article>
+      <div>
+        <img
+          src={getCardImage(adat)}
+          alt={adat.nev}
+          onError={(e) => {
+            const img = e.currentTarget;
+            if (!img.src.endsWith(FALLBACK_IMAGE)) img.src = FALLBACK_IMAGE;
+          }}
+        />
+      </div>
+      <div>
+        <h2>{adat.nev}</h2>
+        <p>{new Date(adat.szuletesidatum).toLocaleDateString("hu-HU")}</p>
+        {adat.ar !== undefined && <p className="ar">{adat.ar} Ft</p>}
+      </div>
+      <div>
+        <button onClick={() => kosarba(adat.id)}> + </button>
+      </div>
+    </article>
+  );
 }
