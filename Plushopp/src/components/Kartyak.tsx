@@ -15,7 +15,7 @@ export default function Kartyak(){
         return <p>Nincs megjeleníthető plüss.</p>
 
     return(
-        <div>
+        <div className="kartyak">
             {plussList.map((adat) => {
                 return(
                     <Kartya

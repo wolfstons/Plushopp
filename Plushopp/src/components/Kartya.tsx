@@ -16,10 +16,9 @@ export default function Kartya({ adat }: KartyaProps) {
   );
 
   return (
-    <article>
-      <div className="nev">
+    <article className={szin}>
+      <div className="nev ">
         <img
-          className={szin}
           src={getCardImage(adat)}
           alt={adat.nev}
           onError={(e) => {

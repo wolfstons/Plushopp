@@ -22,8 +22,6 @@ class DatabaseSeeder extends Seeder
         $kacsa = PlussTipus::create(['tipus' => 'Kacsa']);
         $malac = PlussTipus::create(['tipus' => 'Malac']);
 
-        
-
         Pluss::create(['nev' => 'Bramble',   'szuletesidatum' => '2022-03-14', 'pluss_tipus_id' => $macko->id]);
         Pluss::create(['nev' => 'Mocha',   'szuletesidatum' => '2023-11-02', 'pluss_tipus_id' => $tehen->id]);
         Pluss::create(['nev' => 'Scorch',        'szuletesidatum' => '2021-12-24', 'pluss_tipus_id' => $sarkany->id]);
