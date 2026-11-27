@@ -6,18 +6,13 @@ export default function Kartyak(){
     const {plussList, load, error} = usePlussContext()
 
     if(load){
-    return(
-        <p>Termékek betöltése...</p>
-    )
-  }
-  
-  if(error){
-    <p>
-        return(
-            {error}
-        )
-    </p>
-  }
+        return(<p>Termékek betöltése...</p>)
+    }
+    if(error){
+        return(<p>{error}</p>)
+    }
+    if (plussList.length === 0) 
+        return <p>Nincs megjeleníthető plüss.</p>
 
     return(
         <div>

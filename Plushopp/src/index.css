@@ -28,3 +28,57 @@ h2 {
   color: var(--szoveg-piros);
   font-family: "Focim", serif;
 }
+
+h1{
+  text-align: center;
+}
+
+nav{
+  text-align: center;
+}
+
+nav a{
+  text-decoration: none;
+  padding: 5px;
+} 
+
+article{
+  
+    display: flex;
+    flex-direction: column;
+    padding: 5px;
+    margin: 10px;
+    border-radius: 5pt;
+    border: 2pt rgba(255, 0, 0, 0.438) solid ;
+    
+}
+
+.kep{
+  text-align: center;
+}
+
+.gomb{
+    padding: 5px 10px;
+    background-color: var(--szoveg-piros);
+    border: 1pt solid var(--szoveg-piros);
+    border-radius: 50pt;
+}
+
+.g{
+  text-align: right;
+}
+
+img{
+    width: 25%;
+    height: auto;
+    background-color: var(--hatter-pink);
+    border-radius: 5pt;
+}
+
+.nev{
+  text-align: center;
+}
+
+
+
+

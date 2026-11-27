@@ -4,11 +4,11 @@ function Layout(){
     return(
         <>
             <header>
-                <h1 className="text-center">Webáruház</h1>
-                <nav className="flex gap-2 justify-center">
-                    <NavLink to="/" end>Publikus felület</NavLink>
-                    <NavLink to="/admin">Admin felület</NavLink>
-                    <NavLink to="/kosar">Kosár felület</NavLink>
+                <h1>Plushopp</h1>
+                <nav>
+                    <NavLink to="/" end>Publikus</NavLink>
+                    <NavLink to="/admin">Admin</NavLink>
+                    <NavLink to="/kosar">Kosár</NavLink>
                 </nav>
             </header>
             <main>
